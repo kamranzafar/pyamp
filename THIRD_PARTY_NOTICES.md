@@ -3,7 +3,9 @@
 PyAmp is free software under the GNU General Public License, version 3 or (at your
 option) any later version; see `LICENSE`. Release builds bundle the components
 below, each under its own licence. Where a licence requires it (GPL, LGPL), the
-corresponding source is available at the links given.
+corresponding source is available at the links given. PyAmp's own source, with the
+scripts that build and package it, is `pyamp-<version>-source.tar.gz` on each release
+at <https://github.com/kamranzafar/pyamp/releases>.
 
 ## Audio engine (macOS: `Contents/Frameworks/libmpv/libmpv.dylib`)
 
@@ -11,8 +13,8 @@ PyAmp's own audio-only build: one library with mpv, FFmpeg and their libraries l
 in, built by `packaging/libmpv/build.sh` from the sources pinned in
 `packaging/libmpv/sources.lock` (with a one-line change to mpv's build files so its
 CoreAudio output builds without Cocoa; see the script). The builds for arm64 and x86_64,
-their exact sources and the commit that built them are at
-<https://github.com/kamranzafar/pyamp/releases/tag/libmpv-macos-audio-20261127>.
+their exact sources, and the files that built them (`libmpv-build-files-<date>.tar.gz`)
+are at <https://github.com/kamranzafar/pyamp/releases/tag/libmpv-macos-audio-20261127>.
 
 | Component | Licence | Source |
 |---|---|---|
@@ -32,8 +34,8 @@ licence), compatible with PyAmp's GPL-3.0-or-later.
 
 PyAmp's own audio-only build: one DLL with mpv, FFmpeg and their libraries linked in,
 cross-compiled by `packaging/libmpv/build.sh` from the sources pinned in
-`packaging/libmpv/sources.lock`. The build, its exact sources and the commit
-that built it are at
+`packaging/libmpv/sources.lock`. The build, its exact sources, and the files that built
+it (`libmpv-build-files-<date>.tar.gz`) are at
 <https://github.com/kamranzafar/pyamp/releases/tag/libmpv-windows-audio-20261126>.
 
 | Component | Licence | Source |
